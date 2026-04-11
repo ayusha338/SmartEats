@@ -23,4 +23,4 @@ Thumbs.db
 logs/
 
 # Docker overrides
-docker-compose.override.yml
+docker-compose.override.ymlgit 
