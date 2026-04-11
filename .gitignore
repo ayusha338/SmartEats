@@ -3,6 +3,7 @@ target/
 *.class
 *.jar
 *.war
+*.ear
 
 # IDE
 .idea/
