@@ -1,0 +1,12 @@
+spring:
+  datsource:
+    url: jdbc://mysql://localhost:3006/smarteats_users_dev
+    username: root
+    password: root
+  jpa:
+    show-sql: true   # logs every SQL query — too noisy for prod
+    hibernate:
+      ddl-auto: update
+logging:
+  level:
+    com.smarteats: DEBUG

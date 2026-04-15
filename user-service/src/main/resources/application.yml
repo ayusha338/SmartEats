@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: user-service
+  profiles:
+    active: dev         # default profile — override in prod via env variable
+app:
+  jwt:
+    secret: default-secret-change-in-prod
+    expiration-ms: 86400000   # 24 hours
+  pagination:
+    default-page-size: 20
+    max-page-size: 100

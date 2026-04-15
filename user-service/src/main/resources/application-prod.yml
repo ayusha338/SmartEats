@@ -1,0 +1,12 @@
+spring:
+  datasource:
+    url: ${DB_URL}        # injected by Kubernetes secret
+    username: ${DB_USERNAME}
+    password: ${DB_PASSWORD}
+  jpa:
+    hibernate:
+      ddl-auto: validate      # never alter schema in prod — Flyway handles it
+    show-sql: false
+logging:
+  level:
+    com.smarteats: INFO
