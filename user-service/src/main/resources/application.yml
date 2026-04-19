@@ -3,6 +3,10 @@ spring:
     name: user-service
   profiles:
     active: dev         # default profile — override in prod via env variable
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+    baseline-description: false
 app:
   jwt:
     secret: default-secret-change-in-prod
